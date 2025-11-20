@@ -1,0 +1,525 @@
+{
+  "entities": {
+    "Bill": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Bill",
+      "type": "object",
+      "description": "Represents a bill generated for a table's order at the restaurant.",
+      "properties": {
+        "billNumber": {
+          "type": "string",
+          "description": "Unique bill number or identifier for the bill."
+        },
+        "tableId": {
+          "type": "string",
+          "description": "Reference to the Table entity associated with this bill. (Relationship: Table 1:N Bill)"
+        },
+        "orderItems": {
+          "type": "array",
+          "description": "Array of order items included in the bill.",
+          "items": {
+            "$ref": "#/entities/OrderItem"
+          }
+        },
+        "subtotal": {
+          "type": "number",
+          "description": "Subtotal amount of the bill before taxes and discounts."
+        },
+        "tax": {
+          "type": "number",
+          "description": "Tax amount applied to the bill."
+        },
+        "discount": {
+          "type": "number",
+          "description": "Discount amount applied to the bill."
+        },
+        "serviceCharge": {
+          "type": "number",
+          "description": "Service charge amount added to the bill."
+        },
+        "totalAmount": {
+          "type": "number",
+          "description": "Total amount of the bill after applying taxes, discounts, and service charges."
+        },
+        "paymentMethod": {
+          "type": "string",
+          "description": "Payment method used for the bill (e.g., credit card, cash)."
+        },
+        "status": {
+          "type": "string",
+          "description": "Status of the bill (e.g., paid, unpaid, partially paid)."
+        },
+        "createdBy": {
+          "type": "string",
+          "description": "Identifier of the user who created the bill. Reference to User entity."
+        },
+        "createdAt": {
+          "type": "string",
+          "description": "Timestamp indicating when the bill was created.",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "description": "Timestamp indicating when the bill was last updated.",
+          "format": "date-time"
+        },
+        "splitBillIds": {
+          "type": "array",
+          "description": "References to other Bill entities if this bill was split. (Relationship: Bill 1:N Bill (Split Bills))",
+          "items": {
+            "type": "string"
+          }
+        },
+        "mergedBillId": {
+          "type": "string",
+          "description": "Reference to another Bill entity if this bill was merged into another. (Relationship: Bill 1:1 Bill (Merged Bill))"
+        },
+        "orderId": {
+          "type": "string",
+          "description": "Reference to the Order entity associated with this bill. (Relationship: Order 1:N Bill)"
+        },
+        "customerId": {
+          "type": "string",
+          "description": "Reference to the Customer entity associated with this bill. (Relationship: Customer 1:N Bill)"
+        },
+        "printerConfigId": {
+          "type": "string",
+          "description": "Reference to the Printer Configuration entity used to print this bill."
+        },
+        "posDeviceId": {
+          "type": "string",
+          "description": "Reference to the POS Device entity used for processing this bill."
+        }
+      },
+      "required": [
+        "billNumber",
+        "tableId",
+        "orderItems",
+        "subtotal",
+        "tax",
+        "totalAmount",
+        "paymentMethod",
+        "status",
+        "createdBy",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "OrderItem": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "OrderItem",
+      "type": "object",
+      "description": "Represents an item in the order.",
+      "properties": {
+        "itemId": {
+          "type": "string",
+          "description": "Reference to the MenuItem entity. (Relationship: MenuItem 1:N OrderItem)"
+        },
+        "name": {
+          "type": "string",
+          "description": "Name of the menu item."
+        },
+        "qty": {
+          "type": "number",
+          "description": "Quantity of the menu item ordered."
+        },
+        "price": {
+          "type": "number",
+          "description": "Price of the menu item."
+        }
+      },
+      "required": [
+        "itemId",
+        "name",
+        "qty",
+        "price"
+      ]
+    },
+    "Table": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Table",
+      "type": "object",
+      "description": "Represents a table in the restaurant.",
+      "properties": {
+        "tableNumber": {
+          "type": "string",
+          "description": "Table number or identifier."
+        },
+        "capacity": {
+          "type": "number",
+          "description": "Seating capacity of the table."
+        },
+        "status": {
+          "type": "string",
+          "description": "Current status of the table (e.g., available, occupied, reserved)."
+        }
+      },
+      "required": [
+        "tableNumber",
+        "capacity",
+        "status"
+      ]
+    },
+    "Order": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Order",
+      "type": "object",
+      "description": "Represents an order placed at the restaurant.",
+      "properties": {
+        "orderNumber": {
+          "type": "string",
+          "description": "Unique order number or identifier."
+        },
+        "tableId": {
+          "type": "string",
+          "description": "Reference to the Table entity associated with this order. (Relationship: Table 1:N Order)"
+        },
+        "orderItems": {
+          "type": "array",
+          "description": "Array of order items included in the order. Array of OrderItem objects",
+          "items": {
+            "$ref": "#/entities/OrderItem"
+          }
+        },
+        "orderTime": {
+          "type": "string",
+          "description": "Timestamp indicating when the order was placed.",
+          "format": "date-time"
+        },
+        "status": {
+          "type": "string",
+          "description": "Status of the order (e.g., pending, confirmed, delivered)."
+        },
+        "customerId": {
+          "type": "string",
+          "description": "Reference to the Customer entity associated with this order. (Relationship: Customer 1:N Order)"
+        },
+        "createdBy": {
+          "type": "string",
+          "description": "The UID of the user who created the order."
+        }
+      },
+      "required": [
+        "orderNumber",
+        "tableId",
+        "orderItems",
+        "orderTime",
+        "status",
+        "createdBy"
+      ]
+    },
+    "Customer": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Customer",
+      "type": "object",
+      "description": "Represents a customer of the restaurant.",
+      "properties": {
+        "firstName": {
+          "type": "string",
+          "description": "First name of the customer."
+        },
+        "lastName": {
+          "type": "string",
+          "description": "Last name of the customer."
+        },
+        "email": {
+          "type": "string",
+          "description": "Email address of the customer.",
+          "format": "email"
+        },
+        "phoneNumber": {
+          "type": "string",
+          "description": "Phone number of the customer."
+        }
+      },
+      "required": [
+        "firstName",
+        "lastName"
+      ]
+    },
+    "PrinterConfig": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "PrinterConfig",
+      "type": "object",
+      "description": "Configuration settings for a printer.",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name of the printer configuration."
+        },
+        "connectionType": {
+          "type": "string",
+          "description": "Type of connection (e.g., USB, Network)."
+        },
+        "ipAddress": {
+          "type": "string",
+          "description": "IP address of the printer (if network printer)."
+        }
+      },
+      "required": [
+        "name",
+        "connectionType"
+      ]
+    },
+    "POSDevice": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "POSDevice",
+      "type": "object",
+      "description": "Represents a Point of Sale (POS) device.",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name of the POS device."
+        },
+        "type": {
+          "type": "string",
+          "description": "Type of POS device (e.g., terminal, tablet)."
+        },
+        "serialNumber": {
+          "type": "string",
+          "description": "Serial number of the POS device."
+        }
+      },
+      "required": [
+        "name",
+        "type",
+        "serialNumber"
+      ]
+    },
+    "MenuItem": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "MenuItem",
+      "type": "object",
+      "description": "Represents an item available on the menu.",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name of the menu item."
+        },
+        "category": {
+          "type": "string",
+          "description": "Category of the menu item (e.g., appetizer, main course, dessert)."
+        },
+        "subcategory": {
+          "type": "string",
+          "description": "Subcategory of the menu item."
+        },
+        "price": {
+          "type": "number",
+          "description": "Price of the menu item."
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Tags associated with the menu item."
+        },
+        "isAvailable": {
+          "type": "boolean",
+          "description": "Indicates if the menu item is currently available."
+        },
+        "isCombo": {
+          "type": "boolean",
+          "description": "Indicates if the menu item is a combo."
+        },
+        "comboItems": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Array of itemIds included in the combo."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Timestamp indicating when the menu item was created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Timestamp indicating when the menu item was last updated."
+        }
+      },
+      "required": [
+        "name",
+        "category",
+        "price",
+        "isAvailable",
+        "isCombo",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "MenuCategory": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "MenuCategory",
+      "type": "object",
+      "description": "Represents a category for menu items.",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "The name of the main category."
+        },
+        "subcategories": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "A list of subcategories under this main category."
+        }
+      },
+      "required": [
+        "name"
+      ]
+    },
+    "User": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "User",
+      "type": "object",
+      "description": "Represents a user of the application, typically a staff member.",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "The user's unique ID from Firebase Authentication."
+        },
+        "name": {
+          "type": "string",
+          "description": "The user's display name."
+        },
+        "email": {
+          "type": "string",
+          "description": "The user's email address.",
+          "format": "email"
+        },
+        "role": {
+          "type": "string",
+          "description": "The role of the user.",
+          "enum": [
+            "admin",
+            "chef",
+            "waiter",
+            "billing"
+          ]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Timestamp indicating when the user was created."
+        }
+      },
+      "required": [
+        "uid",
+        "name",
+        "email",
+        "role",
+        "createdAt"
+      ]
+    },
+    "Expense": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Expense",
+      "type": "object",
+      "description": "Represents a single business expense.",
+      "properties": {
+        "description": {
+          "type": "string",
+          "description": "A brief description of the expense."
+        },
+        "category": {
+          "type": "string",
+          "description": "The category of the expense (e.g., Rent, Utilities, Supplies)."
+        },
+        "amount": {
+          "type": "number",
+          "description": "The amount of the expense."
+        },
+        "date": {
+          "type": "string",
+          "format": "date-time",
+          "description": "The date the expense was incurred."
+        },
+        "createdBy": {
+          "type": "string",
+          "description": "The UID of the user who logged the expense."
+        }
+      },
+      "required": [
+        "description",
+        "category",
+        "amount",
+        "date",
+        "createdBy"
+      ]
+    }
+  },
+  "auth": {
+    "providers": [
+      "password"
+    ]
+  },
+  "firestore": {
+    "/bills/{billId}": {
+      "schema": {
+        "$ref": "#/entities/Bill"
+      },
+      "description": "Stores bill data. Includes 'createdBy' (user ID) for ownership."
+    },
+    "/tables/{tableId}": {
+      "schema": {
+        "$ref": "#/entities/Table"
+      },
+      "description": "Stores information about tables in the restaurant."
+    },
+    "/orders/{orderId}": {
+      "schema": {
+        "$ref": "#/entities/Order"
+      },
+      "description": "Stores information about orders placed by customers."
+    },
+    "/customers/{customerId}": {
+      "schema": {
+        "$ref": "#/entities/Customer"
+      },
+      "description": "Stores information about customers."
+    },
+    "/printerConfigs/{printerConfigId}": {
+      "schema": {
+        "$ref": "#/entities/PrinterConfig"
+      },
+      "description": "Stores configurations for printers."
+    },
+    "/posDevices/{posDeviceId}": {
+      "schema": {
+        "$ref": "#/entities/POSDevice"
+      },
+      "description": "Stores information about POS devices."
+    },
+    "/menuItems/{menuItemId}": {
+      "schema": {
+        "$ref": "#/entities/MenuItem"
+      },
+      "description": "Stores information about menu items."
+    },
+    "/menuCategories/{menuCategoryId}": {
+      "schema": {
+        "$ref": "#/entities/MenuCategory"
+      },
+      "description": "Stores menu categories and subcategories."
+    },
+    "/users/{userId}": {
+      "schema": {
+        "$ref": "#/entities/User"
+      },
+      "description": "Stores user profiles and roles."
+    },
+    "/expenses/{expenseId}": {
+      "schema": {
+        "$ref": "#/entities/Expense"
+      },
+      "description": "Stores records of business expenses."
+    }
+  }
+}
+
+    

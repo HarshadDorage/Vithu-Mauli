@@ -1,0 +1,214 @@
+{
+  "placeholderImages": [
+    {
+      "id": "veg-cutlet",
+      "imageUrl": "https://images.unsplash.com/photo-1707339088654-117df66bd55c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx2ZWclMjBjdXRsZXR8ZW58MHx8fHwxNzYzMDMyOTcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "veg cutlet"
+    },
+    {
+      "id": "batata-vada",
+      "imageUrl": "https://picsum.photos/seed/bv1/300/200",
+      "imageHint": "batata vada"
+    },
+    {
+      "id": "kanda-bhaji",
+      "imageUrl": "https://images.unsplash.com/photo-1698254989051-5953ce4f87c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxrYW5kYSUyMGJoYWppfGVufDB8fHx8MTc2MzAzMjk3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "kanda bhaji"
+    },
+    {
+      "id": "paneer-pakoda",
+      "imageUrl": "https://picsum.photos/seed/pp1/300/200",
+      "imageHint": "paneer pakoda"
+    },
+    {
+      "id": "sabudana-vada",
+      "imageUrl": "https://images.unsplash.com/photo-1683533678033-f5d60f0a3437?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzYWJ1ZGFuYSUyMHZhZGF8ZW58MHx8fHwxNzYzMDMyOTcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sabudana vada"
+    },
+    {
+      "id": "tomato-soup",
+      "imageUrl": "https://images.unsplash.com/photo-1626200949817-4719bd60000b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx0b21hdG8lMjBzb3VwfGVufDB8fHx8MTc2Mjk0Mzk3MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tomato soup"
+    },
+    {
+      "id": "sweet-corn-soup",
+      "imageUrl": "https://images.unsplash.com/photo-1721942893909-f0aad0ba1011?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29ybiUyMHNvdXB8ZW58MHx8fHwxNzYzMDMyOTczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "corn soup"
+    },
+    {
+      "id": "manchow-soup",
+      "imageUrl": "https://images.unsplash.com/photo-1746431565490-ae8215cf3235?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtYW5jaG93JTIwc291cHxlbnwwfHx8fDE3NjMwMzI5NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "manchow soup"
+    },
+    {
+      "id": "paneer-butter-masala",
+      "imageUrl": "https://images.unsplash.com/photo-1701579231378-3726490a407b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwYW5lZXIlMjBtYXNhbGF8ZW58MHx8fHwxNzYzMDE0OTkzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "paneer masala"
+    },
+    {
+      "id": "veg-kolhapuri",
+      "imageUrl": "https://images.unsplash.com/photo-1658742438598-02b64301b958?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx2ZWclMjBrb2xoYXB1cml8ZW58MHx8fHwxNzYzMDMyOTcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "veg kolhapuri"
+    },
+    {
+      "id": "mix-veg-curry",
+      "imageUrl": "https://images.unsplash.com/photo-1711360687751-d0cc9c952b49?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtaXglMjB2ZWd8ZW58MHx8fHwxNzYyOTUxODUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mix veg"
+    },
+    {
+      "id": "bhendi-fry",
+      "imageUrl": "https://images.unsplash.com/photo-1723763246578-99e614b2a91b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiaGVuZGklMjBmcnl8ZW58MHx8fHwxNzYzMDMyOTcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bhendi fry"
+    },
+    {
+      "id": "baingan-bharta",
+      "imageUrl": "https://images.unsplash.com/photo-1573262219073-aed5e19cb1b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxiYWluZ2FuJTIwYmhhcnRhfGVufDB8fHx8MTc2MzAzMjk3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "baingan bharta"
+    },
+    {
+      "id": "methi-mutter-malai",
+      "imageUrl": "https://picsum.photos/seed/mmm1/300/200",
+      "imageHint": "methi malai"
+    },
+    {
+      "id": "palak-paneer",
+      "imageUrl": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwYWxhayUyMHBhbmVlcnxlbnwwfHx8fDE3NjI5NDgyNTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "palak paneer"
+    },
+    {
+      "id": "aloo-gobi",
+      "imageUrl": "https://images.unsplash.com/photo-1652545296893-ff9227b3512e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhbG9vJTIwZ29iaXxlbnwwfHx8fDE3NjMwMzI5NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "aloo gobi"
+    },
+    {
+      "id": "steamed-rice",
+      "imageUrl": "https://images.unsplash.com/photo-1648788767168-aa2df5105037?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzdGVhbWVkJTIwcmljZXxlbnwwfHx8fDE3NjI5NDY3NjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "steamed rice"
+    },
+    {
+      "id": "jeera-rice",
+      "imageUrl": "https://images.unsplash.com/photo-1739816548897-d1da02c63a1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxqZWVyYSUyMHJpY2V8ZW58MHx8fHwxNzYzMDMyOTcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "jeera rice"
+    },
+    {
+      "id": "veg-pulao",
+      "imageUrl": "https://images.unsplash.com/photo-1645177628172-a94c1f96e6db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2ZWclMjBwdWxhb3xlbnwwfHx8fDE3NjI5NTEyMTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "veg pulao"
+    },
+    {
+      "id": "paneer-biryani",
+      "imageUrl": "https://images.unsplash.com/photo-1717699538196-d9cd09a884b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwYW5lZXIlMjBiaXJ5YW5pfGVufDB8fHx8MTc2MzAzMjk3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "paneer biryani"
+    },
+    {
+      "id": "curd-rice",
+      "imageUrl": "https://images.unsplash.com/photo-1505216980056-a7b7b1c6e000?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjdXJkJTIwcmljZXxlbnwwfHx8fDE3NjI5NDY3NjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "curd rice"
+    },
+    {
+      "id": "chapati",
+      "imageUrl": "https://images.unsplash.com/photo-1653550027228-e3202a24ccc1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjaGFwYXRpJTIwYnJlYWR8ZW58MHx8fHwxNzYzMDMyOTcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chapati bread"
+    },
+    {
+      "id": "tandoori-roti",
+      "imageUrl": "https://images.unsplash.com/photo-1587837429795-27856bc577ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx0YW5kb29yaSUyMHJvdGl8ZW58MHx8fHwxNzYyOTUyNjQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tandoori roti"
+    },
+    {
+      "id": "butter-roti",
+      "imageUrl": "https://images.unsplash.com/photo-1528396590868-b89fcd81a8fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxidXR0ZXIlMjByb3RpfGVufDB8fHx8MTc2Mjk1MjY0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "butter roti"
+    },
+    {
+      "id": "naan",
+      "imageUrl": "https://images.unsplash.com/photo-1725483990150-61a9fbd746d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxuYWFuJTIwYnJlYWR8ZW58MHx8fHwxNzYyOTk0NDAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "naan bread"
+    },
+    {
+      "id": "butter-naan",
+      "imageUrl": "https://images.unsplash.com/photo-1607344229432-08a46ba0dc42?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxidXR0ZXIlMjBuYWFufGVufDB8fHx8MTc2Mjk1MjY0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "butter naan"
+    },
+    {
+      "id": "garlic-naan",
+      "imageUrl": "https://images.unsplash.com/photo-1606172150255-64e15da65c8c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxnYXJsaWMlMjBuYWFufGVufDB8fHx8MTc2Mjk1MjY0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "garlic naan"
+    },
+    {
+      "id": "misal-pav",
+      "imageUrl": "https://images.unsplash.com/photo-1606491956391-70868b5d0f47?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtaXNhbCUyMHBhdnxlbnwwfHx8fDE3NjMwMzI5NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "misal pav"
+    },
+    {
+      "id": "pav-bhaji",
+      "imageUrl": "https://images.unsplash.com/photo-1619193099710-e54f2e2f1b28?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwYXYlMjBiaGFqaXxlbnwwfHx8fDE3NjMwMzI5NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pav bhaji"
+    },
+    {
+      "id": "vada-pav",
+      "imageUrl": "https://images.unsplash.com/photo-1606491956689-2ea866880c84?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx2YWRhJTIwcGF2fGVufDB8fHx8MTc2MzAzMjk3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vada pav"
+    },
+    {
+      "id": "poha",
+      "imageUrl": "https://images.unsplash.com/photo-1576064535185-9f6e3f24b63e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwb2hhJTIwYnJlYWtmYXN0fGVufDB8fHx8MTc2MzAzMjk3M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "poha breakfast"
+    },
+    {
+      "id": "upma",
+      "imageUrl": "https://images.unsplash.com/photo-1729223921235-e9d001fd9737?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8dXBtYSUyMGJyZWFrZmFzdHxlbnwwfHx8fDE3NjMwMzI5NzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "upma breakfast"
+    },
+    {
+      "id": "chaas",
+      "imageUrl": "https://images.unsplash.com/photo-1727233431592-8baaf337ee44?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjaGFhcyUyMGRyaW5rfGVufDB8fHx8MTc2MzAzMjk3Mnww&ixlibrb-4.1.0&q=80&w=1080",
+      "imageHint": "chaas drink"
+    },
+    {
+      "id": "lassi",
+      "imageUrl": "https://images.unsplash.com/photo-1652081852740-3841e3e8f9cc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bGFzc2klMjBkcmlua3xlbnwwfHx8fDE3NjMwMjQzNzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lassi drink"
+    },
+    {
+      "id": "solkadhi",
+      "imageUrl": "https://images.unsplash.com/photo-1649941872646-2c7de759a4b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzb2xrYWRoaSUyMGRyaW5rfGVufDB8fHx8MTc2MzAzMjk3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "solkadhi drink"
+    },
+    {
+      "id": "coffee",
+      "imageUrl": "https://images.unsplash.com/photo-1536914464651-b89b0d212872?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjb2ZmZWUlMjBkcmlua3xlbnwwfHx8fDE3NjMwMzI5NzJ8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "coffee drink"
+    },
+    {
+      "id": "tea",
+      "imageUrl": "https://images.unsplash.com/photo-1656936599916-c009ade6e7da?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx0ZWElMjBkcmlua3xlbnwwfHx8fDE3NjMwMzI5NzJ8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "tea drink"
+    },
+    {
+      "id": "gulab-jamun",
+      "imageUrl": "https://images.unsplash.com/photo-1616429266392-63ba6f1570a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxndWxhYiUyMGphbXVufGVufDB8fHx8MTc2Mjk0Njc2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gulab jamun"
+    },
+    {
+      "id": "shrikhand",
+      "imageUrl": "https://images.unsplash.com/photo-1604442247807-69dd2578ff64?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzaHJpa2hhbmQlMjBzd2VldHxlbnwwfHx8fDE3NjMwMzI5NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shrikhand sweet"
+    },
+    {
+      "id": "basundi",
+      "imageUrl": "https://images.unsplash.com/photo-1757583013723-45a174227e5c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxiYXN1bmRpJTIwc3dlZXR8ZW58MHx8fHwxNzYzMDMyOTczfDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "basundi sweet"
+    },
+    {
+      "id": "amrakhand",
+      "imageUrl": "https://picsum.photos/seed/a1/300/200",
+      "imageHint": "amrakhand sweet"
+    },
+    {
+      "id": "ice-cream",
+      "imageUrl": "https://images.unsplash.com/photo-1501443762994-82bd5dace89a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxpY2UlMjBjcmVhbXxlbnwwfHx8fDE3NjI5NDY2ODZ8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "ice cream"
+    }
+  ]
+}

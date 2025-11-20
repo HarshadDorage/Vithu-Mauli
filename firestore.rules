@@ -1,0 +1,84 @@
+
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function getUserData(userId) {
+      return get(/databases/$(database)/documents/users/$(userId)).data;
+    }
+
+    function getUserRole(userId) {
+      return getUserData(userId).role;
+    }
+
+    function isAdmin() {
+      return isSignedIn() && getUserRole(request.auth.uid) == 'admin';
+    }
+    
+    function isChef() {
+      return isSignedIn() && getUserRole(request.auth.uid) == 'chef';
+    }
+
+    function isBilling() {
+      return isSignedIn() && (getUserRole(request.auth.uid) == 'billing' || isAdmin());
+    }
+
+    function isOwner(userId) {
+      return request.auth.uid == userId;
+    }
+    
+    match /users/{userId} {
+      allow list: if isAdmin();
+      allow read: if isSignedIn() && (isAdmin() || isOwner(userId));
+      allow write: if isAdmin();
+      allow create: if isOwner(userId);
+    }
+    
+    match /menuItems/{menuItemId} {
+      allow read: if isSignedIn();
+      allow create, update, delete: if isBilling() || isAdmin();
+    }
+    
+    match /tables/{tableId} {
+      allow read: if isSignedIn();
+      allow create, delete: if isAdmin();
+      allow update: if isSignedIn(); // Waiters need to update status
+    }
+    
+    match /orders/{orderId} {
+      allow list: if isSignedIn();
+      allow read: if isBilling() || isOwner(resource.data.createdBy) || isAdmin();
+      allow create: if isOwner(request.resource.data.createdBy);
+      allow update: if (isOwner(resource.data.createdBy) && (resource.data.status == 'draft' || request.resource.data.status == 'billed')) || isChef() || isBilling() || isAdmin();
+      allow delete: if isAdmin();
+    }
+    
+    match /expenses/{expenseId} {
+      allow read, write: if isAdmin();
+    }
+
+    match /bills/{billId} { 
+      allow read, write: if isBilling() || isAdmin(); 
+    }
+    
+    match /customers/{customerId} { 
+      allow read, write: if isBilling() || isAdmin(); 
+    }
+    
+    match /printerConfigs/{printerConfigId} { 
+      allow read, write: if isBilling() || isAdmin(); 
+    }
+    
+    match /posDevices/{posDeviceId} { 
+      allow read, write: if isBilling() || isAdmin(); 
+    }
+    
+    match /menuCategories/{menuCategoryId} { 
+      allow read, write: if isBilling() || isAdmin(); 
+    }
+  }
+}
